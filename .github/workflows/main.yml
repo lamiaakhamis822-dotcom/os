@@ -10,10 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     
-     - name: "printing files before"
-       run: ls
-
      - uses: actions/checkout@v3
-
-     - name: "printing files after"
-       run: ls
+ 
+     - name: "docker login"
+       run: docker login -u ${{ secrets.DOCKER_USERNAME }} -p ${{ secrets.DOCKER_TOKEN }}
